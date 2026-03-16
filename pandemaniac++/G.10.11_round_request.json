@@ -1,0 +1,103 @@
+{
+  "graph_name": "G.10.11",
+  "num_players": 2,
+  "round": 4,
+  "budget_remaining": 658,
+  "owned_sections": ["S5", "S1", "S7"],
+  "history": [
+    {"round": 1, "section_id": "S0", "bids": {"TA_1yellow1brown": 0, "1yellow1brown": 0}, "winners": [], "clearing_price": 1},
+    {"round": 1, "section_id": "S1", "bids": {"TA_1yellow1brown": 342, "1yellow1brown": 82}, "winners": ["TA_1yellow1brown"], "clearing_price": 82},
+    {"round": 1, "section_id": "S2", "bids": {"TA_1yellow1brown": 0, "1yellow1brown": 0}, "winners": [], "clearing_price": 1},
+    {"round": 1, "section_id": "S3", "bids": {"TA_1yellow1brown": 0, "1yellow1brown": 0}, "winners": [], "clearing_price": 1},
+    {"round": 1, "section_id": "S4", "bids": {"TA_1yellow1brown": 404, "1yellow1brown": 81}, "winners": ["TA_1yellow1brown"], "clearing_price": 81},
+    {"round": 1, "section_id": "S5", "bids": {"TA_1yellow1brown": 0, "1yellow1brown": 84}, "winners": ["1yellow1brown"], "clearing_price": 1},
+    {"round": 1, "section_id": "S6", "bids": {"TA_1yellow1brown": 0, "1yellow1brown": 0}, "winners": [], "clearing_price": 1},
+    {"round": 1, "section_id": "S7", "bids": {"TA_1yellow1brown": 253, "1yellow1brown": 73}, "winners": ["TA_1yellow1brown"], "clearing_price": 73},
+    {"round": 1, "section_id": "S8", "bids": {"TA_1yellow1brown": 0, "1yellow1brown": 0}, "winners": [], "clearing_price": 1},
+    {"round": 1, "section_id": "S9", "bids": {"TA_1yellow1brown": 0, "1yellow1brown": 0}, "winners": [], "clearing_price": 1},
+  
+    {"round": 2, "section_id": "S0", "bids": {"TA_1yellow1brown": 0, "1yellow1brown": 0}, "winners": [], "clearing_price": 1},
+    {"round": 2, "section_id": "S1", "bids": {"TA_1yellow1brown": 261, "1yellow1brown": 0}, "winners": ["TA_1yellow1brown"], "clearing_price": 1},
+    {"round": 2, "section_id": "S2", "bids": {"TA_1yellow1brown": 0, "1yellow1brown": 0}, "winners": [], "clearing_price": 1},
+    {"round": 2, "section_id": "S3", "bids": {"TA_1yellow1brown": 0, "1yellow1brown": 0}, "winners": [], "clearing_price": 1},
+    {"round": 2, "section_id": "S4", "bids": {"TA_1yellow1brown": 308, "1yellow1brown": 0}, "winners": ["TA_1yellow1brown"], "clearing_price": 1},
+    {"round": 2, "section_id": "S5", "bids": {"TA_1yellow1brown": 0, "1yellow1brown": 310}, "winners": ["1yellow1brown"], "clearing_price": 1},
+    {"round": 2, "section_id": "S6", "bids": {"TA_1yellow1brown": 0, "1yellow1brown": 0}, "winners": [], "clearing_price": 1},
+    {"round": 2, "section_id": "S7", "bids": {"TA_1yellow1brown": 193, "1yellow1brown": 190}, "winners": ["TA_1yellow1brown"], "clearing_price": 190},
+    {"round": 2, "section_id": "S8", "bids": {"TA_1yellow1brown": 0, "1yellow1brown": 0}, "winners": [], "clearing_price": 1},
+    {"round": 2, "section_id": "S9", "bids": {"TA_1yellow1brown": 0, "1yellow1brown": 0}, "winners": [], "clearing_price": 1},
+  
+    {"round": 3, "section_id": "S0", "bids": {"TA_1yellow1brown": 0, "1yellow1brown": 0}, "winners": [], "clearing_price": 1},
+    {"round": 3, "section_id": "S1", "bids": {"TA_1yellow1brown": 195, "1yellow1brown": 448}, "winners": ["1yellow1brown"], "clearing_price": 195},
+    {"round": 3, "section_id": "S2", "bids": {"TA_1yellow1brown": 0, "1yellow1brown": 0}, "winners": [], "clearing_price": 1},
+    {"round": 3, "section_id": "S3", "bids": {"TA_1yellow1brown": 0, "1yellow1brown": 0}, "winners": [], "clearing_price": 1},
+    {"round": 3, "section_id": "S4", "bids": {"TA_1yellow1brown": 231, "1yellow1brown": 0}, "winners": ["TA_1yellow1brown"], "clearing_price": 1},
+    {"round": 3, "section_id": "S5", "bids": {"TA_1yellow1brown": 0, "1yellow1brown": 150}, "winners": ["1yellow1brown"], "clearing_price": 1},
+    {"round": 3, "section_id": "S6", "bids": {"TA_1yellow1brown": 0, "1yellow1brown": 0}, "winners": [], "clearing_price": 1},
+    {"round": 3, "section_id": "S7", "bids": {"TA_1yellow1brown": 144, "1yellow1brown": 400}, "winners": ["1yellow1brown"], "clearing_price": 144},
+    {"round": 3, "section_id": "S8", "bids": {"TA_1yellow1brown": 0, "1yellow1brown": 0}, "winners": [], "clearing_price": 1},
+    {"round": 3, "section_id": "S9", "bids": {"TA_1yellow1brown": 0, "1yellow1brown": 0}, "winners": [], "clearing_price": 1}
+    ],
+  "sections": [
+    {
+      "id": "S0",
+      "nodes": 35,
+      "unique_edges": 548,
+      "max_degree": 47
+    },
+    {
+      "id": "S1",
+      "nodes": 46,
+      "unique_edges": 1142,
+      "max_degree": 111
+    },
+    {
+      "id": "S2",
+      "nodes": 37,
+      "unique_edges": 869,
+      "max_degree": 56
+    },
+    {
+      "id": "S3",
+      "nodes": 52,
+      "unique_edges": 745,
+      "max_degree": 53
+    },
+    {
+      "id": "S4",
+      "nodes": 42,
+      "unique_edges": 906,
+      "max_degree": 131
+    },
+    {
+      "id": "S5",
+      "nodes": 54,
+      "unique_edges": 1591,
+      "max_degree": 77
+    },
+    {
+      "id": "S6",
+      "nodes": 49,
+      "unique_edges": 787,
+      "max_degree": 79
+    },
+    {
+      "id": "S7",
+      "nodes": 62,
+      "unique_edges": 1218,
+      "max_degree": 82
+    },
+    {
+      "id": "S8",
+      "nodes": 64,
+      "unique_edges": 583,
+      "max_degree": 39
+    },
+    {
+      "id": "S9",
+      "nodes": 59,
+      "unique_edges": 136,
+      "max_degree": 7
+    }
+  ]
+}

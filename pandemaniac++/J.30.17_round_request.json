@@ -1,0 +1,70 @@
+{
+  "graph_name": "J.30.17",
+  "num_players": 15,
+  "round": 1,
+  "budget_remaining": 1000,
+  "owned_sections": [],
+  "history": [],
+  "sections": [
+    {
+      "id": "S0",
+      "nodes": 702,
+      "unique_edges": 34962.5,
+      "max_degree": 319
+    },
+    {
+      "id": "S1",
+      "nodes": 807,
+      "unique_edges": 57019,
+      "max_degree": 1972
+    },
+    {
+      "id": "S2",
+      "nodes": 796,
+      "unique_edges": 25131.5,
+      "max_degree": 287
+    },
+    {
+      "id": "S3",
+      "nodes": 731,
+      "unique_edges": 22115,
+      "max_degree": 344
+    },
+    {
+      "id": "S4",
+      "nodes": 701,
+      "unique_edges": 16673,
+      "max_degree": 251
+    },
+    {
+      "id": "S5",
+      "nodes": 937,
+      "unique_edges": 43785,
+      "max_degree": 489
+    },
+    {
+      "id": "S6",
+      "nodes": 1004,
+      "unique_edges": 85939,
+      "max_degree": 2202
+    },
+    {
+      "id": "S7",
+      "nodes": 709,
+      "unique_edges": 39783,
+      "max_degree": 515
+    },
+    {
+      "id": "S8",
+      "nodes": 702,
+      "unique_edges": 29292,
+      "max_degree": 754
+    },
+    {
+      "id": "S9",
+      "nodes": 2911,
+      "unique_edges": 48209,
+      "max_degree": 205
+    }
+  ]
+}
